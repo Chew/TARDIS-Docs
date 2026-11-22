@@ -41,7 +41,7 @@ The Protons and Electrons are the same number and are based on the Atomic Number
 | ![Ca](/images/chemistry/elements/20.png)           | [Calcium](https://en.wikipedia.org/wiki/Calcium)             | Ca     | 20            | 20       |
 | ![Sc](/images/chemistry/elements/21.png)           | [Scandium](https://en.wikipedia.org/wiki/Scandium)           | Sc     | 21            | 24       |
 | ![Ti](/images/chemistry/elements/22.png)           | [Titanium](https://en.wikipedia.org/wiki/Titanium)           | Ti     | 22            | 26       |
-| ![V](/images/chemistry/elements/21.png)            | [Vanadium](https://en.wikipedia.org/wiki/Vanadium)           | V      | 23            | 28       |
+| ![V](/images/chemistry/elements/23.png)            | [Vanadium](https://en.wikipedia.org/wiki/Vanadium)           | V      | 23            | 28       |
 | ![Cr](/images/chemistry/elements/24.png)           | [Chromium](https://en.wikipedia.org/wiki/Chromium)           | Cr     | 24            | 28       |
 | ![Mn](/images/chemistry/elements/25.png)           | [Manganese](https://en.wikipedia.org/wiki/Manganese)         | Mn     | 25            | 30       |
 | ![Fe](/images/chemistry/elements/26.png)           | [Iron](https://en.wikipedia.org/wiki/Iron)                   | Fe     | 26            | 30       |
