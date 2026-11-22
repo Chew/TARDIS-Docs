@@ -4,6 +4,7 @@ title: Whovian Food
 ---
 
 import TabbedImage from '@site/src/components/TabbedImage'
+import Recipe from "@site/src/components/Recipe";
 
 # Whovian Food
 
@@ -13,16 +14,42 @@ For best results (and custom textures) you should use the [TARDIS-Resource-Pack]
 
 ## Jelly Babies
 
-The fourth Doctor’s favourite! A shapeless recipe, jelly babies are crafted with 1 slimeball, 1 sugar, and 1 dye of any
-colour. To see the recipe type:
+The fourth Doctor’s favourite! A shapeless recipe, jelly babies are crafted with 1 slimeball, 1 sugar, and 1 dye of any colour. To see the recipe type:
 
-```
-/tardisrecipe jelly-baby
-```
+`/tardisrecipe jelly-baby`
+
+| Ingredients | Crafting recipe | Flavour |
+| ----------- | --------------- | ------------- |
+| [Sugar](https://minecraft.wiki/w/Sugar)<br/>[Slime Ball](https://minecraft.wiki/w/Slime_Ball)<br/>[Green Dye](https://minecraft.wiki/w/Green_Dye) | <Recipe icons={['sugar','slime-ball','green-dye','air','air','air','air','air','air','apple-jelly-baby']} /> | apple |
 
 Each recipe gives 4 coloured jelly babies, eating a jelly baby restores one hunger.
 
-<TabbedImage name={"Jelly Baby"} description={"Jelly baby crafting"} folder={"docs"} image={"jelly-baby-recipe.png"} />
+### Flavours
+
+<table>
+<tr style={{border:'none'}}>
+<td style={{width:'300px',border:'none',verticalAlign:'top'}}>
+- <span class="rc-item rc-minecraft_green_dye" style={{ width: '24px', height: '24px' }}></span> Apple
+- <span class="rc-item rc-minecraft_blue_dye" style={{ width: '24px', height: '24px' }}></span> Blueberry
+- <span class="rc-item rc-minecraft_light_blue_dye" style={{ width: '24px', height: '24px' }}></span> Bubblegum
+- <span class="rc-item rc-minecraft_brown_dye" style={{ width: '24px', height: '24px' }}></span> Cappuccino
+- <span class="rc-item rc-minecraft_gray_dye" style={{ width: '24px', height: '24px' }}></span> Earl Grey
+- <span class="rc-item rc-minecraft_purple_dye" style={{ width: '24px', height: '24px' }}></span> Grape
+- <span class="rc-item rc-minecraft_cyan_dye" style={{ width: '24px', height: '24px' }}></span> Island Punch
+- <span class="rc-item rc-minecraft_yellow_dye" style={{ width: '24px', height: '24px' }}></span> Lemon
+</td>
+<td style={{border:'none',verticalAlign:'top'}}>
+- <span class="rc-item rc-minecraft_black_dye" style={{ width: '24px', height: '24px' }}></span> Licorice
+- <span class="rc-item rc-minecraft_lime_dye" style={{ width: '24px', height: '24px' }}></span> Lime
+- <span class="rc-item rc-minecraft_orange_dye" style={{ width: '24px', height: '24px' }}></span> Orange
+- <span class="rc-item rc-minecraft_red_dye" style={{ width: '24px', height: '24px' }}></span> Raspberry
+- <span class="rc-item rc-minecraft_pink_dye" style={{ width: '24px', height: '24px' }}></span> Strawberry
+- <span class="rc-item rc-minecraft_white_dye" style={{ width: '24px', height: '24px' }}></span> Vanilla
+- <span class="rc-item rc-minecraft_light_gray_dye" style={{ width: '24px', height: '24px' }}></span> Vodka
+- <span class="rc-item rc-minecraft_magenta_dye" style={{ width: '24px', height: '24px' }}></span> Watermelon
+</td>
+</tr>
+</table>
 
 ### Paper Bag
 
@@ -30,62 +57,60 @@ You can store your jelly babies in a paper bag.
 - SHIFT-click the bag in inventory to store up to 4 stacks of Jelly Babies in it
 - RIGHT-click the bag in inventory to get a random Jelly Baby out of the bag
 
+`/trecipe paper-bag`
 
-    /tardisrecipe paper-bag
+| Ingredients | Crafting recipe | Difficulty |
+| ----------- | --------------- | ------------- |
+| [Paper](https://minecraft.wiki/w/Paper)<br/>[Lapis Block](https://minecraft.wiki/w/Lapis_Block) | <Recipe icons={['air','air','air','paper','lapis-block','paper','air','paper','air','paper-bag']} /> | easy |
+| [Lapis Block](https://minecraft.wiki/w/Lapis_Block)<br/>[Comparator](https://minecraft.wiki/w/Comparator)<br/>[Paper](https://minecraft.wiki/w/Paper)<br/>[Shulker Shell](https://minecraft.wiki/w/Shulker_Shell) | <Recipe icons={['air','lapis-block','comparator','paper','shulker-shell','paper','air','paper','air','paper-bag']} /> | hard |
 
 ## Fish Fingers
 
-One half of the eleventh Doctor’s regeneration food. A shaped recipe, fish fingers are crafted with 2 bread, and 1 raw
-fish. To see the recipe type:
+One half of the eleventh Doctor’s regeneration food. A shaped recipe, fish fingers are crafted with 2 bread, and 1 raw fish. To see the recipe type:
 
-```
-/tardisrecipe fish-finger
-```
+`/trecipe fish-finger`
+
+| Ingredients | Crafting recipe |
+| ----------- | --------------- |
+| [Bread](https://minecraft.wiki/w/Bread)<br/>[Cod](https://minecraft.wiki/w/Cod) | <Recipe icons={['air','bread','air','air','cod','air','air','bread','air','fish-finger']} /> |
 
 Each recipe gives 3 fish fingers, eating a fish finger restores 2.5 hunger.
 
-<TabbedImage name={"Fish Finger"} description={"Fish finger crafting"} folder={"docs"} image={"fish-finger-recipe.png"} />
-
 ## Bowl of Custard
 
-The other part of the eleventh Doctor’s regeneration food, together they make fish custard! A shapeless recipe, custard
-is crafted with 1 bucket of milk, 1 egg, and 1 wooden bowl. To see the recipe type:
+The other part of the eleventh Doctor’s regeneration food, together they make fish custard! A shapeless recipe, custard is crafted with 1 bucket of milk, 1 egg, and 1 wooden bowl. To see the recipe type:
 
-```
-/tardisrecipe custard
-```
+`/trecipe bowl-of-custard`
+
+| Ingredients | Crafting recipe |
+| ----------- | --------------- |
+| [Egg](https://minecraft.wiki/w/Egg)<br/>[Bowl](https://minecraft.wiki/w/Bowl)<br/>[Milk Bucket](https://minecraft.wiki/w/Milk_Bucket) | <Recipe icons={['bowl','milk-bucket','egg','air','air','air','air','air','air','bowl-of-custard']} /> |
 
 Each recipe gives one bowl of custard, eating custard restores 3 hunger.
 
-<TabbedImage name={"Bowl of Custard"} description={"Bowl of Custard crafting"} folder={"docs"} image={"bowl-of-custard-recipe.png"} />
-
 ## Jammy Dodgers
 
-The eleventh Doctor fooled the Daleks into thinking a Jammy Dodger was a self-destruct button for the TARDIS. A shaped
-recipe, Jammy Dodgers are crafted the same way as cookies, but instead of cocoa beans, 1 red dye is used. To see the
-recipe type:
+The eleventh Doctor fooled the Daleks into thinking a Jammy Dodger was a self-destruct button for the TARDIS. A shaped recipe, Jammy Dodgers are crafted the same way as cookies, but instead of cocoa beans, 1 red dye is used. To see the recipe type:
 
-```
-/tardisrecipe jammy-dodger
-```
+`/trecipe jammy-dodger`
+
+| Ingredients | Crafting recipe |
+| ----------- | --------------- |
+| [Wheat](https://minecraft.wiki/w/Wheat)<br/>[Sweet Berries](https://minecraft.wiki/w/Sweet_Berries) | <Recipe icons={['air','air','air','wheat','sweet-berries','wheat','air','air','air','jammy-dodger']} /> |
 
 Each recipe gives 8 Jammy Dodgers, eating a Jammy Dodger restores 1 hunger.
 
-<TabbedImage name={"Jammy Dodger"} description={"Jammy dodger crafting"} folder={"docs"} image={"jammy-dodger-recipe.png"} />
-
 ## Custard Creams
 
-The thirteenth Doctor thought that Custard Creams were "the best" type of biscuit. A shaped
-recipe, Custard Creams are crafted the same way as cookies, but instead of cocoa beans, 1 yellow dye is used. To see the
-recipe type:
+The thirteenth Doctor thought that Custard Creams were "the best" type of biscuit. A shaped recipe, Custard Creams are crafted the same way as cookies, but instead of cocoa beans, 1 yellow dye is used. To see the recipe type:
 
-```
-/tardisrecipe custard-cream
-```
+`/trecipe custard-cream`
+
+| Ingredients | Crafting recipe | Difficulty |
+| ----------- | --------------- | ------------- |
+| [Wheat](https://minecraft.wiki/w/Wheat)<br/>[Yellow Dye](https://minecraft.wiki/w/Yellow_Dye) | <Recipe icons={['air','air','air','wheat','yellow-dye','wheat','air','air','air','custard-cream']} /> | easy |
 
 Each recipe gives 8 Custard Creams, eating a Custard Cream restores 1 hunger.
-
-<TabbedImage name={"Custard Cream"} description={"Custard Cream crafting"} folder={"docs"} image={"custard-cream-recipe.png"} />
 
 ### Custard cream dispenser
 
@@ -101,4 +126,4 @@ To add a Custard cream dispenser to your TARDIS:
 
 All the food items, including all 16 jelly baby flavours.
 
-<TabbedImage name={"All the food"} description={"All the food"} folder={"docs"} image={"all-tardis-food.png"} />
+<TabbedImage name={"All the food"} description={"All TARDIS food items."} folder={"docs"} image={"all-tardis-food.png"} />

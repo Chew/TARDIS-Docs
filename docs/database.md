@@ -9,17 +9,17 @@ The TARDIS plugin stores extensive records in a database. This page has details 
 
 ## Which database type to use?
 
-By default TARDIS uses a file-based SQLite database - this is the recommended type to use for optimal performance:
+By default TARDIS uses a file-based `SQLite` database - this is the recommended type to use for optimal performance:
 
 - Reading from a local file is 99% of the time going to be faster than reading from a separate database server.
-- Back ups are easy - just backup TARDIS.db file with the rest of the server. This ensures all player, world save, and TARDIS data is in sync with each other.
+- Back ups are easy - just backup `TARDIS.db` file with the rest of the server. This ensures all player, world save, and TARDIS data is in sync with each other.
 
-The other option is to use a server-based MySQL database - _we don't recommend this for various reasons_:
+The other option is to use a server-based `MySQL` database - _we don't recommend this for various reasons_:
 
 - It’s slower.
 - It’s more complex.
 - The data is never needed across multiple servers at once because TARDISes cannot travel between servers.
-- It makes backup recovery much more challenging. If you roll back the server for whatever reason, you will also need to roll back the tables on the MySQL server to a dump taken at the same exact time as my server backup, otherwise the server’s save state may not agree with whatever data is in the TARDIS database.
+- It makes backup recovery much more challenging. If you roll back the server for whatever reason, you will also need to roll back the tables on the MySQL server to a dump taken at the same exact time as a server backup, otherwise the server’s save state may not agree with whatever data is in the TARDIS database.
 
 ## Editing the database
 

@@ -18,7 +18,7 @@ The plugin will automatically try to create the world when it first starts up.
 
 ```
   /tardisconfig default_world true
-  /tardisconfig default_world_name TARDIS_TimeVortex
+  /tardisconfig default_world_name tardis_timevortex
   /tardisconfig include_default_world false
   /tardisconfig create_worlds false
 ```

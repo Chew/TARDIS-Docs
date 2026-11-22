@@ -144,7 +144,7 @@ Uses: Crafting [Glow Sticks](products#glow-sticks)
 
 Recipe command: `/tardischemistry formula Ink`
 
-Elements required to craft: 1 Iron, 1 Sulfur, and 4 Oxygen.
+Elements required to craft: 1 Iron, 1 Sulfur, and 4 Oxygen
 
 Uses: None known beyond [Vanilla uses](https://minecraft.wiki/w/Ink_Sac)
 
@@ -152,7 +152,7 @@ Uses: None known beyond [Vanilla uses](https://minecraft.wiki/w/Ink_Sac)
 
 Recipe command: `/tardischemistry formula Iron_Sulfide`
 
-Elements required to craft: 1 Iron?
+Elements required to craft: 26 Iron and 16 Sulfur
 
 Uses: None known
 
@@ -176,7 +176,7 @@ Uses: None known
 
 Recipe command: `/tardischemistry formula Luminol`
 
-Elements required to craft: 8 Carbon, 7 Hydrogen, 3 Nitrogen, and 2 Oxygen.
+Elements required to craft: 8 Carbon, 7 Hydrogen, 3 Nitrogen, and 2 Oxygen
 
 Uses: Crafting [Glow Sticks](products#glow-sticks)
 
@@ -184,7 +184,7 @@ Uses: Crafting [Glow Sticks](products#glow-sticks)
 
 Recipe command: `/tardischemistry formula Lye`
 
-Elements required to craft: 1 Sodium, 1 Oxygen, and 1 Hydrogen.
+Elements required to craft: 1 Sodium, 1 Oxygen, and 1 Hydrogen
 
 Uses: None known
 
@@ -192,7 +192,7 @@ Uses: None known
 
 Recipe command: `/tardischemistry formula Magnesium_Nitrate`
 
-Elements required to craft: 2 Magnesium, 2 Nitrogen, and 6 Oxygen.
+Elements required to craft: 2 Magnesium, 2 Nitrogen, and 6 Oxygen
 
 Uses: None known
 
@@ -200,7 +200,7 @@ Uses: None known
 
 Recipe command: `/tardischemistry formula Magnesium_Oxide`
 
-Elements required to craft: 1 Magnesium and 1 Oxygen.
+Elements required to craft: 1 Magnesium and 1 Oxygen
 
 Uses: None known
 
@@ -256,7 +256,7 @@ Uses: Crafting [Heat Blocks](products#heat-block)
 
 Recipe command: `/tardischemistry formula Soap`
 
-Elements required to craft: 18 Carbon, 35 Hydrogen, 1 Sodium, and 2 Oxygen.
+Elements required to craft: 18 Carbon, 35 Hydrogen, 1 Sodium, and 2 Oxygen
 
 Uses: None known
 
@@ -264,7 +264,7 @@ Uses: None known
 
 Recipe command: `/tardischemistry formula Sodium_Acetate`
 
-Elements required to craft: 2 Carbon, 3 Hydrogen, 1 Sodium, 2 Oxygen.
+Elements required to craft: 2 Carbon, 3 Hydrogen, 1 Sodium, 2 Oxygen
 
 Uses: Crafting [Ice Bombs](products#ice-bomb)
 

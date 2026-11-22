@@ -27,3 +27,7 @@ The status of the block is either a `REDSTONE_BLOCK` when the sensor state evalu
 ## Adding the sensors
 
 To add a status block to the TARDIS, place a redstone block and update it with `/tardis update [block name]`, where `block name` is one of those from the table above.
+
+## Removing sensors
+
+To remove an unused sensor run the command `/tardis update [block name] unlock`. The database record will be cleared and the block can be broken and removed.
