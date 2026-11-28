@@ -81,7 +81,7 @@ the [planets.yml configuration file](configuration/planets). Below is a sample c
 each line.
 
 For acid potion effects, see
-the [Bukkit PotionType Enum](https://jd.papermc.io/paper/1.21.10/org/bukkit/potion/PotionType.html).
+the [Bukkit PotionType Enum](https://jd.papermc.io/paper/26.3/org/bukkit/potion/PotionType.html).
 
 ```yaml title="/plugins/TARDIS/planets.yml"
 # other config #
