@@ -74,6 +74,21 @@ To get the best experience on these planets, it's recommended to enable the [Wee
 
 ![Cryogenic chamber](/images/docs/telos_cryo_2.jpg)
 
+## Planet Karn
+
+![planet telos](/images/docs/karn.jpg)
+
+- This world is limited to a red desert wasteland biome with terracotta ridges.
+- Crashed Dalek spaceships can be found (shot down by The Sisterhood of Karn).
+- Crashed Dalek spaceships contain chests of [Dalekanium](dalekanium) (between 1 - 5 per chest).
+- [Dalekanium](dalekanium) can be crafted into tools, weapons and armour.
+- [The Sisterhood of Karn](sisterhood-of-karn) can be found in mazes near the surface.
+- You can trade with the Sisterhood to obtain the [Elixir of Life](/modules/regeneration#elixir-of-life)
+
+![Cryogenic chamber](/images/docs/karn_crashed_ship.jpg)
+
+![Cryogenic chamber](/images/docs/karn_ship_interior.jpg)
+
 ## Enabling Planets
 
 All planets must be enabled using the `/tardisworld enable` command. There are some world specific options in
