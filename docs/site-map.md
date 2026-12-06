@@ -117,8 +117,10 @@ import TabItem from '@theme/TabItem';
 </TabItem>
 <TabItem value="D" label="D">
 
+[Dalekanium](dalekanium "Dalekanium")  
 [Daleks](modules/weeping-angels#daleks "Daleks")  
 [Dalek Sec](modules/weeping-angels#dalek-sec "Dalek Sec")  
+[Dark Star Alloy](dark-star-alloy "Dark Star Alloy")  
 [Davros](modules/weeping-angels#davros "Davros")  
 [Death location](save-sign#death-location "Death location")  
 [Desktop Theme](desktop-theme "Desktop Theme")  
@@ -212,6 +214,7 @@ import TabItem from '@theme/TabItem';
 <TabItem value="K" label="K">
 
 [K-9](modules/weeping-angels#k-9 "K-9")  
+[Karn](planets#planet-karn "Karn")  
 [Key](commands/player-preferences#player-preference-commands "Key")  
 [Keyboard](keyboard "TARDIS Keyboard")  
 [Kitchen](rooms/kitchen "Kitchen Room")  
@@ -300,12 +303,13 @@ import TabItem from '@theme/TabItem';
 [Sea Devils](modules/weeping-angels#sea-devils "Sea Devils")  
 [Seed Blocks](creating-a-tardis#tardis-types "Seed Blocks")  
 [Semi-random parking areas](commands/area#semi-random-parking-areas "Semi-random parking areas")  
-[Shell room](/rooms/shell "Shell room")  
 [Sensor blocks](/sensors "Sensors")  
 [Shell Loader](/rooms/shell#shell-loader "Shell Loader")  
+[Shell room](/rooms/shell "Shell room")  
 [Siege mode](siege-mode "Siege Mode")  
 [Siluria](planets#planet-siluria "Siluria")  
 [Silent](modules/weeping-angels#silent "Silent")  
+[Sisterhood of Karn](sisterhood-of-karn "Sisterhood of Karn")  
 [Skaro](planets#planet-skaro "Skaro")  
 [Skins](skins "Skins")  
 [Slide Rack](chemistry-lab/microscope#slide-rack "Slide Rack")  

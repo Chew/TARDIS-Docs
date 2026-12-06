@@ -6,8 +6,8 @@ keywords: [planet, planets, gallifrey, siluria, skaro, telos]
 
 # Planets
 
-The TARDIS plugin has 4 built-in planets from the Whoniverse. To enable the planets on the server use the
-command `/tardisworld enable [gallifrey|siluria|skaro|telos]` - this will enable the worlds on _planets.yml_, load the related
+The TARDIS plugin has 5 built-in planets from the Whoniverse. To enable the planets on the server use the
+command `/tardisworld enable [gallifrey|karn|siluria|skaro|telos]` - this will enable the worlds on _planets.yml_, load the related
 listener classes on the server, and generate the spawn chunks ready for TARDIS time travel.
 
 ### Prior to v4.9.0

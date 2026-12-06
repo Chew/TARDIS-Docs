@@ -97,6 +97,16 @@ const sidebars: SidebarsConfig = {
         'flying',
         'throttle',
         'console',
+        {
+            type: 'category',
+            label: 'Planets',
+            items: [
+                'planets',
+                'dalekanium',
+                'dark-star-alloy',
+                'sisterhood-of-karn',
+            ]
+        },
       ],
     },
     {
