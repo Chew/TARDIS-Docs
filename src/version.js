@@ -1,4 +1,4 @@
 export const siteVariables = {
-    versionNumber: '7.1.4',
-    serverVersion: '26.3'
+    versionNumber: '7.2.0',
+    serverVersion: '26.4'
 };
