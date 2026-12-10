@@ -12,6 +12,7 @@ A sample is provided below, while the table at the bottom of the page lists all 
 
 ```yaml title="/plugins/TARDIS/config.yml"
 allow:
+  flight: true
   mob_farming: true
   spawn_eggs: true
   emergency_npc: true
@@ -41,6 +42,7 @@ allow:
 
 <ConfigTable name="/plugins/TARDIS/config.yml" data={
     `allow:
+      flight: true # Sets whether players can use the [exterior flight](/flying) feature. Change to \`false\` if conflicts occur with other plugins or mods.
       mob_farming: true # Sets whether players can [farm mobs](farming) when entering the TARDIS.
       spawn_eggs: true # Sets whether the player receives mob spawn eggs when TARDIS mob farming (and there is no farm room grown).
       emergency_npc: true # Sets whether the [Emergency Program One](emergency-program-one) feature is enabled.

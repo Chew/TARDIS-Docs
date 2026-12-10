@@ -9,6 +9,16 @@ From version 5 of the TARDIS plugin, you can fly the TARDIS exterior around your
 _This is a __Java__ only feature that works with custom model police box presets_, so you will also need to use the
 [TARDIS-Resource-Pack](/resource-packs).
 
+### Configuration
+
+You can enable / disable exterior flight in the config:
+
+```yaml title="/plugins/TARDIS/config.yml"
+allow:
+  flight: true
+  ...
+```
+
 ### Permission
 
 You will need the permission `tardis.fly` to pilot your TARDIS.
