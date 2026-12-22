@@ -1,0 +1,121 @@
+---
+layout: default
+title: Sonic Blaster
+keywords: [blaster, sonic blaster]
+---
+
+import Recipe from "@site/src/components/Recipe";
+
+# Sonic Blaster
+
+A sonic blaster, or squareness gun, is a type of weapon available in the 51st century. They were produced at the
+[Villengard](https://tardis.wiki/wiki/Villengard) factory, until it was destroyed by the Doctor, and replaced by banana groves.
+
+![Sonic Blaster](/images/docs/blaster.png)
+
+![Sonic Blaster in action](/images/docs/sonic-blaster-action.jpg)
+
+> Bananas are good
+
+## Enabling the Module
+
+To use the Sonic Blaster [module](../modules.md), it must be enabled in the TARDIS config. You can either:
+
+1. Type `/tardisconfig sonic_blaster [true|false]` to enable or disable the feature.
+2. Edit the _plugins/TARDIS/config.yml_ file and set `modules.sonic_blaster: true`.
+
+:::note
+
+A server restart is required when changing the config value.
+
+:::
+
+## Configuration
+
+```yaml title="/plugins/TARDIS/blaster.yml"
+# how far the blaster can reach
+max_distance: 10.0
+# blocks of distance per tier (tier 1..5)
+tier_step: 2.0
+# seconds between uses
+cooldown: 5
+# full battery
+max_charge: 1000
+# charge per block removed (~25 block cut = ~125)
+cost_per_block: 5
+# charge per block restored
+restore_cost_per_block: 20
+# undo steps kept per player
+history_size: 5
+# seconds before a cut can no longer be restored (0 = never)
+undo_expiry: 600
+# keep undo history in the database across restarts
+persist_history: true
+# per-tier sounds, beam, particles and hole outline
+effects: true
+# true: gravel falls, water flows, torches pop. false: clean cut
+apply_physics: true
+# blocks the blaster will not remove
+blocked_materials:
+    - OBSIDIAN
+    - CRYING_OBSIDIAN
+    - REINFORCED_DEEPSLATE
+# chime + "Blaster ready" when the cooldown ends
+ready_ping: true
+```
+
+## Crafting
+
+`/trecipe sonic-blaster`
+
+| Ingredients | Crafting recipe |
+| ----------- | --------------- |
+| [Oak Button](https://minecraft.wiki/w/Oak_Button)<br/>[Sonic Oscillator](/recipes/sonic-circuits/sonic-oscillator)<br/>[Dispenser](https://minecraft.wiki/w/Dispenser)<br/>[TNT](https://minecraft.wiki/w/TNT)<br/>[Blaster Battery](/recipes/misc/blaster-battery) | <Recipe icons={['dispenser','tnt','dispenser','tnt','tardis:sonic-oscillator','tnt','tardis:blaster-battery','oak-button','tardis:blaster-battery','sonic-blaster']} /> |
+
+`/trecipe blaster-battery`
+
+| Ingredients | Crafting recipe |
+| ----------- | --------------- |
+| [Orange Stained Glass](https://minecraft.wiki/w/Orange_Stained_Glass)<br/>[Redstone](https://minecraft.wiki/w/Redstone)<br/>[Bucket](https://minecraft.wiki/w/Bucket) | <Recipe icons={['air','orange-stained-glass','air','air','redstone','air','air','bucket','air','blaster-battery']} /> |
+
+## Use
+
+> The blaster uses digital technology to create a sonic wave, projected into the form of pulsing squares of blue light,
+> which could can through thick walls. It also has a reverse function which can replace the removed chunk of material
+> afterwards. This is deemed a "special feature" of the blaster, and is said to use up a lot of the batteries on which
+> it runs.
+
+### Blasting
+
+**Left-clicking** the blaster removes a square portion of blocks.
+
+- There is a cooldown period between uses (default `5` seconds).
+- The distance from the targeted block determines the width and depth of the hole and the effects that are displayed when blasting.
+  -  `1x2x13`, `2x2x6`, `3x3x3`, `4x4+3x3`, and `5x5x1`.
+  -  Each removes about 25 blocks, so a cut costs roughly the same wherever it is aimed.
+- Some blocks cannot be blasted, these include liquids, tile entities (containers and spawners, to avoid item loss), protected blocks (e.g. by WorldGuard, GriefPrevention), TARDIS exterior blocks, and any blocks listed in the `blocked_materials` config option in _blaster.yml_.
+- With `apply_physics: true` gravel falls, water flows and torches pop.
+   :::warning
+   
+   Falling blocks can't be restored, so set it to `false` if you want clean, fully reversible cuts.
+   
+   :::
+- The blaster cut goes into the face you hit, so aiming at the floor drills a shaft and aiming at a wall drills a tunnel. The angle between your view and the surface also shortens the depth, so grazing shots barely penetrate.
+
+### Restoring
+
+**Right-clicking** the blaster reverses the blocks that were last blasted.
+
+- There is a five blast history limit.
+- History is persisted over restarts (if `persist_history: true` is set in the config).
+- History expires after `undo_expiry` (default `600` seconds).
+
+### Recharging
+
+**Sneak + right-clicking** with a Blaster Battery in your off hand recharges the sonic blaster.
+
+- Removing blocks costs `cost_per_block` each (default `5`).
+- If the battery can't cover a whole cut, you get a smaller one, nearest blocks first.
+- Restoring costs `restore_cost_per_block` each (default `20`), and is all or nothing.
+- A low battery also shortens the depth of a cut.
+
