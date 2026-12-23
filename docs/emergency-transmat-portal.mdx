@@ -1,0 +1,59 @@
+---
+layout: default
+title: Emergency Transmat Portal
+---
+
+import ConfigTable from "@site/src/components/ConfigTable";
+import Recipe from "@site/src/components/Recipe";
+
+# Emergency Transmat Portal
+
+You can use the Emergency Transmat Portal to enter your TARDIS when you are unable to access the exterior door.
+
+![Emergency Transmat Portal](/images/docs/emergency_transmat_portal.jpg)
+
+## Construction
+
+Build an inverted `U` of Blue Wool blocks, 3 blocks wide and 3 blocks tall. There should be two blocks clear in the middle for the player to be able to walk through.
+
+```
+X X X
+X . X     X = Blue Wool
+X . X     . = Air
+```
+
+Any portal orientation will work - east/west or north/south.
+
+## Use
+
+To use the transmat portal, click any of the blue wool blocks with a Transmat Circuit.
+
+![Transmat Circuit](https://raw.githubusercontent.com/eccentricdevotion/TARDIS-Resource-Pack/96981c487c2f3c373246dbb5cd21e63e48e0d820/assets/tardis/textures/item/circuit/circuit_transmat.png)
+
+- The circuit is single use only and will be consumed.
+- You will be prompted to walk through the portal.
+- Walk through the portal!
+- The player must have a TARDIS to activate the portal.
+- The player will always be transported to their own TARDIS.
+
+The portal deactivates once a player has passed through it, but can be reactivated with another Transmat Circuit.
+
+`/trecipe transmat-circuit`
+
+| Ingredients | Crafting recipe | Difficulty |
+| ----------- | --------------- | ------------- |
+| [Chorus Fruit](https://minecraft.wiki/w/Chorus_Fruit)<br/>[Hazandra](/hazandra)<br/>[Repeater](https://minecraft.wiki/w/Repeater) | <Recipe icons={['air','chorus-fruit','air','chorus-fruit','tardis:hazandra','chorus-fruit','repeater','chorus-fruit','repeater','transmat-circuit']} /> | easy |
+| [Chorus Fruit](https://minecraft.wiki/w/Chorus_Fruit)<br/>[Hazandra](/hazandra)<br/>[Repeater](https://minecraft.wiki/w/Repeater)<br/>[Ender Pearl](https://minecraft.wiki/w/Ender_Pearl) | <Recipe icons={['ender-pearl','chorus-fruit','ender-pearl','chorus-fruit','tardis:hazandra','chorus-fruit','repeater','chorus-fruit','repeater','transmat-circuit']} /> | hard |
+
+## Configuration
+
+```yaml title="/plugins/TARDIS/config.yml"
+allow:
+  emergency_transmat: true
+```
+
+<ConfigTable name="/plugins/TARDIS/config.yml" data={
+    `allow:
+       emergency_transmat: true # Whether players can activate an Emergency Transmat Portal.
+`
+} />

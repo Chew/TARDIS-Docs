@@ -249,6 +249,8 @@ const sidebars: SidebarsConfig = {
             'backdoors',
             'view-interior',
             'translator',
+            'hazandra',
+            'emergency-transmat-portal'
           ]
           },
         'farming',
@@ -386,6 +388,7 @@ const sidebars: SidebarsConfig = {
             'recipes/item-circuits/sonic-generator',
             'recipes/item-circuits/sonic-oscillator',
             'recipes/item-circuits/tardis-stattenheim-circuit',
+            'recipes/item-circuits/transmat-circuit',
           ]
         },
         {
@@ -419,6 +422,7 @@ const sidebars: SidebarsConfig = {
             'recipes/planets/rust-plague-sword',
             'recipes/misc/tardis-schematic-wand',
             'recipes/misc/sonic-dock',
+            'recipes/misc/hazandra',
           ]
         },
         {
