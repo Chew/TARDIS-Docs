@@ -46,7 +46,7 @@ const config: Config = {
       tagName: 'link',
       attributes: {
         rel: 'stylesheet',
-        href: 'https://assets.rendermite.dev/icons/26.3/rc-minecraft-64.css',
+        href: 'https://assets.rendermite.dev/icons/26.4.1/rc-minecraft-64.css',
       },
     },
   ],
