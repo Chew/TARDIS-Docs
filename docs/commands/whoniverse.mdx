@@ -1,0 +1,69 @@
+---
+layout: default
+title: Whoniverse Command
+---
+
+import CommandTable from "@site/src/components/CommandTable";
+
+# Whoniverse Commands
+
+:::info
+
+The `/whoniverse` command is only relevant if the [Whoniverse](/planets#the-whoniverse) dimension is enabled on the server.
+
+:::
+
+## `/whoniverse`
+
+<CommandTable data={
+    `whoniverse:
+    description: Pre- and re-generate, and teleport to Whoniverse regions.
+    permission: tardis.admin
+    usage: /<command> [subcommand] [options...]
+    `
+}
+args={
+    `
+    pregen:
+      description: Pre-generate a Whoniverse region.
+      usage: /<command> pregen [all|region|stop]
+    reset:
+      description: Reset a Whoniverse region.
+      usage: /<command> reset [region]
+    tp:
+      description: Teleport to a Whoniverse region.
+      usage: /<command> tp [region]
+    `
+}
+extra='false'
+>
+
+</CommandTable>
+
+## Whoniverse time travel
+
+To time travel to the Whoniverse, you can use the command:
+
+ ```
+ /tardistravel whoniverse [region]
+ ```
+ 
+<CommandTable data={
+`whoniverse:
+    description: Travel to destinations in various ways, or cancel travelling.
+    permission: tardis.timetravel
+    usage: /<command> [subcommand] [options...]
+    `
+}
+args={
+    `
+    whoniverse:
+      description: Time travel to a Whoniverse region (caves, gallifrey, karn, siluria, skaro, telos).
+      usage: /<command> whoniverse [region]
+    `
+}
+extra='false'
+>
+</CommandTable>
+
+`[region]` should be one of `cave`, `gallifrey`, `karn`, `siluria`, `skaro`, or `telos`.

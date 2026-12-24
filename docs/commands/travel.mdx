@@ -76,6 +76,9 @@ args={
       description: Time travel to a village or other structure.
       permission: tardis.timetravel.village
       usage: /<command> village [optional structure]
+    whoniverse:
+      description: Time travel to a Whoniverse region (caves, gallifrey, karn, siluria, skaro, telos).
+      usage: /<command> whoniverse [region]
     `
 }
 extra='false'
@@ -116,3 +119,13 @@ tilde character (`~`). In this case the TARDIS would travel `20` blocks in the x
 y-direction (UP/DOWN) and negative `35` blocks in the z-direction (NORTH) from its current location.
 
 :::
+
+## Time travelling in the Whoniverse
+
+To time travel to the Whoniverse, you can use the command:
+
+ ```
+ /tardistravel whoniverse [region]
+ ```
+ 
+`[region]` should be one of `cave`, `gallifrey`, `karn`, `siluria`, `skaro`, or `telos`.

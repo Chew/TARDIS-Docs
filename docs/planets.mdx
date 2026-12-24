@@ -121,6 +121,34 @@ extra='false'
 
 </CommandTable>
 
+:::note
+
+Depending on the specs of your server, region pre-generation may take some time (`> 1 hour`, longer if players are online) - progress is shown in the server log. Chunks are loaded asynchronously, so shouldn't affect game play.
+
+```
+[TARDIS] [PreGen:All Regions] 5.7% (5649/98304) | New: 5606 | Skipped: 43 | Speed: 23.4/s | ETA: 66m 7s
+[TARDIS] [PreGen:All Regions] 5.9% (5753/98304) | New: 5710 | Skipped: 43 | Speed: 23.3/s | ETA: 66m 11s
+[TARDIS] [PreGen:All Regions] 6.0% (5875/98304) | New: 5832 | Skipped: 43 | Speed: 23.3/s | ETA: 66m 2s
+[TARDIS] [PreGen:All Regions] 6.1% (5987/98304) | New: 5944 | Skipped: 43 | Speed: 23.3/s | ETA: 66m 0s
+[TARDIS] [PreGen:All Regions] 6.2% (6099/98304) | New: 6056 | Skipped: 43 | Speed: 23.3/s | ETA: 65m 59s
+[TARDIS] [PreGen:All Regions] 6.3% (6218/98304) | New: 6175 | Skipped: 43 | Speed: 23.3/s | ETA: 65m 52s
+[TARDIS] [PreGen:All Regions] 6.4% (6331/98304) | New: 6288 | Skipped: 43 | Speed: 23.3/s | ETA: 65m 49s
+```
+
+Expect a disk space requirement of `~2GB` for a fully generated Whoniverse.
+
+:::
+
+### Time travelling in the Whoniverse
+
+To time travel to the Whoniverse, you can use the command:
+
+ ```
+ /tardistravel whoniverse [region]
+ ```
+ 
+`[region]` should be one of `cave`, `gallifrey`, `karn`, `siluria`, `skaro`, or `telos`.
+
 ## Enabling Planets
 
 All planets must be enabled using the `/tardisworld enable` command. There are some world specific options in
