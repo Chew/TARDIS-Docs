@@ -9,16 +9,8 @@ import CommandTable from "@site/src/components/CommandTable";
 # Planets
 
 The TARDIS plugin has 5 built-in planets from the Whoniverse. To enable the planets on the server use the
-command `/tardisworld enable [gallifrey|karn|siluria|skaro|telos]` - this will enable the worlds on _planets.yml_, load the related
+command `/tardisworld enable [gallifrey|karn|siluria|skaro|telos|whoniverse]` - this will enable the worlds on _planets.yml_, load the related
 listener classes on the server, and generate the spawn chunks ready for TARDIS time travel.
-
-### Prior to v4.9.0
-
-The planets are created by installing custom datapacks on the server. To enable the planets on the server use the
-command `/tardisworld load [gallifrey|siluria|skaro]` - this will install the appropriate custom dimension datapack on
-the server, and the world will be generated on the next server restart. The worlds will be named according to vanilla
-Minecraft conventions using the default world name as specified in `server.properties` e.g. _world_tardis_gallifrey_,
-_world_tardis_siluria_, and _world_tardis_skaro_
 
 The planets are listed and described below!
 
@@ -91,14 +83,16 @@ To get the best experience on these planets, it's recommended to enable the [Wee
 
 ![Cryogenic chamber](/images/docs/karn_ship_interior.jpg)
 
-## The Whonivese
+## The Whoniverse
+
+![The Whoniverse](/images/docs/whoniverse_grid.jpg)
 
 If you don't want to enable a whole lot of worlds on your server, you can enable the special Whoniverse dimension.
 This world contains six regions, one for each of the Gallifrey, Karn, Siluria, Skaro, Telos and Caves dimensions.
 
 Each region is surrounded by a world border and is far enough away from the others so that it can't be seen in the distance.
 
-The regions can be pre- and re-generated with a commands.
+The regions can be pre- and re-generated with commands.
 
 ### `/whoniverse` command
 
@@ -114,17 +108,18 @@ args={
     pregen:
       description: Pre-generate a Whoniverse region.
       usage: /<command> pregen [all|region|stop]
+    reset:
+      description: Reset a Whoniverse region.
+      usage: /<command> reset [region]
     tp:
       description: Teleport to a Whoniverse region.
       usage: /<command> tp [region]
-
     `
 }
 extra='false'
 >
 
 </CommandTable>
-
 
 ## Enabling Planets
 
@@ -186,7 +181,15 @@ telos:
 
 :::tip[tl;dr]
 
-1. Use the command `/tardisworld enable [gallifrey|siluria|skaro|telos]`
+1. Use the command `/tardisworld enable [gallifrey|siluria|skaro|telos|whoniverse]`
 2. (Re)start the server
 
 :::
+
+### Prior to v4.9.0
+
+The planets are created by installing custom datapacks on the server. To enable the planets on the server use the
+command `/tardisworld load [gallifrey|siluria|skaro]` - this will install the appropriate custom dimension datapack on
+the server, and the world will be generated on the next server restart. The worlds will be named according to vanilla
+Minecraft conventions using the default world name as specified in `server.properties` e.g. _world_tardis_gallifrey_,
+_world_tardis_siluria_, and _world_tardis_skaro_
