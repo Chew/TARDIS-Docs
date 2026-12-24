@@ -1,8 +1,10 @@
 ---
 layout: default
 title: Planets
-keywords: [planet, planets, gallifrey, siluria, skaro, telos]
+keywords: [planet, planets, gallifrey, siluria, skaro, telos, whoniverse]
 ---
+
+import CommandTable from "@site/src/components/CommandTable";
 
 # Planets
 
@@ -88,6 +90,41 @@ To get the best experience on these planets, it's recommended to enable the [Wee
 ![Cryogenic chamber](/images/docs/karn_crashed_ship.jpg)
 
 ![Cryogenic chamber](/images/docs/karn_ship_interior.jpg)
+
+## The Whonivese
+
+If you don't want to enable a whole lot of worlds on your server, you can enable the special Whoniverse dimension.
+This world contains six regions, one for each of the Gallifrey, Karn, Siluria, Skaro, Telos and Caves dimensions.
+
+Each region is surrounded by a world border and is far enough away from the others so that it can't be seen in the distance.
+
+The regions can be pre- and re-generated with a commands.
+
+### `/whoniverse` command
+
+<CommandTable data={
+    `whoniverse:
+    description: Pre- and re-generate, and teleport to Whoniverse regions.
+    permission: tardis.admin
+    usage: /<command> [subcommand] [options...]
+    `
+}
+args={
+    `
+    pregen:
+      description: Pre-generate a Whoniverse region.
+      usage: /<command> pregen [all|region|stop]
+    tp:
+      description: Teleport to a Whoniverse region.
+      usage: /<command> tp [region]
+
+    `
+}
+extra='false'
+>
+
+</CommandTable>
+
 
 ## Enabling Planets
 
