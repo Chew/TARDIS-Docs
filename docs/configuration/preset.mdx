@@ -33,9 +33,10 @@ police_box:
         name_tardis: false # Sets whether to put the player&rsquo;s name on the Police Box sign.
         use_nick: false # Sets whether to use the player’s nick name on the Police Box sign.
         view_interior:
-            enabled: false # Sets whether player’s can view the TARDIS interior when opening the exterior TARDIS door.
-            type: maps # Whether to use two \`maps\` in item frames, or send block change \`packets\` 
-            use_console_size: false # Sets whether the the interior view distance uses the interior console size or a default 16 blocks - only used if \`type\` is set to \`packets\`
+            enabled: true # Sets whether player’s can view the TARDIS interior when opening the exterior TARDIS door.
+            type: packets # Whether to use two \`maps\` in item frames, or send block change \`packets\` 
+            use_console_size: true # Sets whether the the interior view distance uses the interior console size or a default 16 blocks - only used if \`type\` is set to \`packets\`
+            outward_distance: 48 # Sets the view distance when looking from the interior to the exterior - only used if \`type\` is set to \`packets\`
         materialise: true # Sets whether the TARDIS runs the materialising animation when it takes off and lands.
         materialisation_style: PHASE # How the TARDIS exterior phases in and out. One of: \`PHASE\` - faint and partial models alternate, then solid and partial alternate, ending solid (default). \`FADE\` - ghostly fade: long faint hold, blips that get closer together, then solid with a flicker back. \`ANIMATED\` - only two models: "phasing" then solid. Intended for an animated texture on the transparent models. Solid for the last ~1s of landing and the first ~2s of take-off. \`ORIGINAL\` - the original fixed pattern (stained, glass, stained, solid, repeating).
         sign_colour: WHITE # Sets the colour of the text on a TARDIS sign. Must be a valid NamedTextColor value, see [https://javadoc.io/doc/net.kyori/adventure-api/4.3.0/net/kyori/adventure/text/format/NamedTextColor.html](https://javadoc.io/doc/net.kyori/adventure-api/4.3.0/net/kyori/adventure/text/format/NamedTextColor.html)

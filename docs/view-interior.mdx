@@ -1,31 +1,36 @@
 ---
 layout: default
-title: View Interior
+title: Bigger on the inside
+keywords: [BOTI,boti,view interior,view exterior]
 ---
 
 import ConfigTable from "@site/src/components/ConfigTable";
 
-# View Interior
+# Bigger on the inside
 
-As of TARDIS v4.11.0 you can view the interior of the TARDIS through the open Chameleon preset door). This feature is
-currently a work in progress.
+You can view the interior of the TARDIS through the open Chameleon preset door, and the exterior from an open interior door.
 
-The Chameleon preset must be one with an _actual door block_, not a trapdoor or one of the coloured item frame / armour stand Police Boxes.
+The Chameleon preset must be one with an _actual door block_, not a trapdoor or one of the coloured item frame / armour stand Police Boxes. The interior must use a regular Minecraft door, not a custom modeled one.
 
-To enable/disable the viewing of interiors:
+To enable/disable the viewing of interiors/exteriors:
 
 - use the command `/tardisconfig view_interior [true|false]`
 
-There are two other config options:
+There are three other config options:
 
-- `policebox.view_interior.type: [maps|packets]`, if set to `packets` then you will see the blocks behind the door change.
+- `policebox.view_interior.type: [maps|packets]`, if set to `packets` then you will see the blocks behind the door change for both interior and exterior views. If set to `maps` only the _interior_ is shown see [Alternative interior view](#alternative-interior-view).
 - `policebox.view_interior.use_console_size: [true|false]`, if `true` this sets the view distance to the size of the TARDIS interior rather than the default 16 blocks.
+- `policebox.view_interior.outward_distance: [distance]`, sets the view distance when looking from the interior to the exterior. The default `48` blocks, range can be set anywhere from `8` to `96`.
 
 ![View Interior](/images/docs/view_interior.jpg)
 
 When you open your exterior TARDIS door, you will see the interior features of your TARDIS.
 
-## Alternative interior `view
+![View Exterior](/images/docs/view_exterior.jpg)
+
+When you open your interior TARDIS door, you will see the world on the outside.
+
+## Alternative interior view
 
 You can change the way that interior views are displayed to use custom images on maps. See the `type` config option below - if set to `maps` the bigger on the inside effect looks like this:
 
@@ -37,9 +42,10 @@ You can change the way that interior views are displayed to use custom images on
     `police_box:
 
         view_interior:
-            enabled: false # Sets whether player’s can view the TARDIS interior when opening the exterior TARDIS door.
-            type: maps # Whether to use two \`maps\` in item frames, or send block change \`packets\` 
-            use_console_size: false # Sets whether the the interior view distance uses the interior console size or a default 16 blocks - only used if \`type\` is set to \`packets\`
+            enabled: true # Sets whether player’s can view the TARDIS interior when opening the exterior TARDIS door.
+            type: packets # Whether to use two \`maps\` in item frames, or send block change \`packets\` 
+            use_console_size: true # Sets whether the the interior view distance uses the interior console size or a default 16 blocks - only used if \`type\` is set to \`packets\`
+            outward_distance: 48 # Sets the view distance when looking from the interior to the exterior - only used if \`type\` is set to \`packets\`
 `
 }>
 
