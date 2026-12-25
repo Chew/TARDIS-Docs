@@ -10,8 +10,20 @@ The TARDIS plugin includes an in-game help system. You can access this help by:
 
 - Opening the [Control Menu](/control-menu) and clicking the _Info_ button
 - Clicking a placed and updated Information System button
+- Using the `/tardisinfo` command
 
-## Player preference
+:::info
+
+As of TARDIS v7.2.2 the TARDIS Information System only uses Dialogs (for Java Edition) and Forms for (Bedrock Edition). See the `@depecated` warnings below.
+
+:::
+
+### Dialog
+
+![TARDIS Information System](/images/docs/information_system_dialog.jpg)
+
+
+## `@deprecated` Player preference
 
 There are two player preferences related to the TARDIS Information System:
 
@@ -22,15 +34,11 @@ There are two player preferences related to the TARDIS Information System:
 | `dialogs` | description | Toggle whether dialogs are shown (where available) instead of inventory GUIs. |
 |  | usage | `/tardisprefs dialogs [on\|off]` |
 
-### Dialog
-
-![TARDIS Information System](/images/docs/information_system_dialog.jpg)
-
-### Chat interface
+### `@deprecated` Chat interface
 
 ![TARDIS Information System](/images/docs/information_system_chat.jpg)
 
-### Inventory GUI
+### `@deprecated` Inventory GUI
 
 ![TARDIS Information System](/images/docs/information_system_gui_1.jpg)
 
