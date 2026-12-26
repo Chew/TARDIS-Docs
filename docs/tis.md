@@ -18,10 +18,13 @@ As of TARDIS v7.2.2 the TARDIS Information System only uses Dialogs (for Java Ed
 
 :::
 
-### Dialog
+### Java dialog
 
 ![TARDIS Information System](/images/docs/information_system_dialog.jpg)
 
+### Bedrock form
+
+![TARDIS Information System](/images/docs/information_system_form.jpg)
 
 ## `@deprecated` Player preference
 
