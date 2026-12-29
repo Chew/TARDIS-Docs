@@ -5,17 +5,6 @@ title: Genetic Manipulator (AKA Lazarus Device)
 
 # TARDIS Genetic Manipulator (AKA Lazarus Device)
 
-:::info[Recommendation]
-
-Although not required, the Genetic Manipulator works best when the following two plugins are installed alongside TARDIS:
-
-- [LibsDisguises](https://github.com/libraryaddict/LibsDisguises/releases), and its dependency
-- [PacketEvents](https://github.com/retrooper/packetevents/releases/)
-
-Genetic manipulation will still work without LibsDisguises, but the changes will only be visible to other players, not yourself.
-
-:::
-
 ## Genetic Manipulation
 
 The Lazarus Device is a hypersonic soundwave manipulator invented by Professor Richard Lazarus. The machine can turn
@@ -68,3 +57,14 @@ You can also access all the skins of the Whovian characters available in the [Te
 ### Video
 
 <iframe src="https://player.vimeo.com/video/87380933" width="600" height="366" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+
+:::info[Older versions of the plugin]
+
+For TARDIS versions prior to `v7.3.0` - although not required, the Genetic Manipulator works best when the following two plugins are installed alongside TARDIS:
+
+- [LibsDisguises](https://github.com/libraryaddict/LibsDisguises/releases), and its dependency
+- [PacketEvents](https://github.com/retrooper/packetevents/releases/)
+
+Genetic manipulation will still work without LibsDisguises, but the changes will only be visible to other players, not yourself.
+
+:::
