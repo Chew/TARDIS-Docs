@@ -184,6 +184,7 @@ import TabItem from '@theme/TabItem';
 [HADS](hads "HADS")  
 [Handbrake](faqs#handbrake "Handbrake")  
 [Handles](handles "Handles")  
+[Handles Programming](handles-programming "Handles Programming")  
 [Hath](modules/weeping-angels#hath "Hath")  
 [Hazandra](hazandra "Hazandra")  
 [Headless Monks](modules/weeping-angels#headless-monk "Headless Monks")  
