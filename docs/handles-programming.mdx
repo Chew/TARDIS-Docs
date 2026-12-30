@@ -1,0 +1,204 @@
+---
+layout: default
+title: Handles Programming
+---
+
+import HandlesIconRow from '@site/src/components/HandlesIconRow';
+
+# Handles Programming
+
+You can extend Handles’ functionality a bit with events and actions by coding Handles Program Disks.
+
+:::caution
+
+The programming feature is not fully tested and you may run into bugs! Please report them to [the issues tab on GitHub](https://github.com/eccentricdevotion/TARDIS/issues) if you do.
+
+:::
+
+Clicking on Handles while sneaking opens the Handles Program GUI where you can create program disks, allowing you to extend Handles’ functionality with events, actions, and Advanced Console Disks.
+
+The Handles programming is block based &mdash; instructions are represented as blocks that you add in a particular order to create a program that Handles can run.
+
+![Handles Program GUI](/images/docs/handles-program-gui.jpg)
+
+- Blocks are read left to right, top to bottom.
+- Empty slots are ignored.
+
+## Editor controls
+
+- **Category:** click a category button to load the palette with the associated coding blocks.
+- **Palette:** click to pick up a coding block.
+- **Program grid:** left click places, picks up or swaps. Right click removes a block, or places one and keeps holding it.
+- **Storage disks:** pick one up from your inventory and click the grid after a `TRAVEL` block. You keep the disk. Valid disks are: AREA, BIOME, PLAYER, and SAVE.
+- The **Save** button checks the program first and reports the row and column of any mistake.
+- The **Disk** button opens the Saved Programs GUI.
+
+## Instructions
+
+| Blocks                                                        | Meaning                                                 |
+|---------------------------------------------------------------|---------------------------------------------------------|
+| `DOOR` [=] `OPEN` / `CLOSE` / `LOCK` / `UNLOCK`                         | Door actions                                            |
+| `LIGHTS` / `SIEGE` [=] `ON` / `OFF`                                   |                                                         |
+| `POWER` [=] `ON` / `OFF` / `SHOW` / `REDSTONE`                          | `REDSTONE` pulses the Handles button for 1 second         |
+| `HIDE`, `REBUILD`, `SCAN`, `TAKE OFF`, `LAND`, `COME HERE `               | Commands                                                |
+| `TRAVEL` `RANDOM` / `HOME` / `RECHARGER` / a storage disk             |                                                         |
+| `TRAVEL` [`X` value] [`Y` value] [`Z` value]                          | Missing axes stay as they are                           |
+| `VARIABLE` [`n`] = value                                          | `n` picks a variable; all start at 0 and last for one run |
+| `IF` condition `DO` ... [`ELSE IF` condition `DO` ...] [`ELSE` ...] `END` |                                                         |
+| `FOR` `VARIABLE` [`n`] = a `TO` b `DO` ... `END`                          | Inclusive, counts down if b < a                         |
+| `BREAK`                                                         | Leaves the innermost FOR                                |
+
+## Values and conditions
+
+- Number blocks side by side join up (`1 0 0 `is `100`).
+- Also: minus sign, VARIABLE [n], ARTRON, X, Y, Z (current position), LIGHTS / POWER / SIEGE (compare with ON / OFF), DOOR (compare with LOCK / UNLOCK, using `==` or not equal), flip a coin, random number (0 to n).
+- Operators: `*` `/` modulo, then `+` `-`, then comparisons, then `AND`, then `OR`. There are no brackets; use a variable.
+
+## Speaking
+
+`SAY ...` talks to you, `COMPANIONS SAY ...` to companions aboard.
+
+- Follow with any mix of named paper, numbers, VARIABLE, ARTRON, X, Y, Z.
+- To add text, name a piece of paper in an anvil and click it onto the programming grid.
+
+## Who and what
+
+- TIME_LORD: true when you are aboard your TARDIS.
+- COMPANIONS: how many of your companions are aboard.
+- TARDIS == / not equal FLYING, LANDED or HIDDEN.
+
+## Companion events
+
+A greeting looks like this, where "Welcome aboard" is the named paper:
+
+```
+COMPANIONS ENTRY DO COMPANIONS SAY "Welcome aboard" VISITOR
+```
+
+<HandlesIconRow
+  icons={[
+    'handles_companions',
+    'handles_entry',
+    'handles_do',
+    'handles_companions',
+    'handles_say',
+    'handles_paper',
+    'handles_visitor'
+  ]}
+/>
+
+- This will run when one of your companions enters your TARDIS.
+- `EXIT` works the same way.
+- You must be online.
+
+## Events
+
+Put the event block first, then DO:
+
+<HandlesIconRow
+  icons={[
+    'handles_exit',
+    'handles_do',
+    'handles_door',
+    'handles_door_close',
+    'handles_door',
+    'handles_door_lock'
+  ]}
+/>
+
+ This also works:
+
+<HandlesIconRow
+  icons={[
+    'handles_artron_level',
+    'handles_less_than',
+    'handles_1',
+    'handles_0',
+    'handles_0',
+    'handles_do'
+  ]}
+/> 
+
+An event program runs at most once every 5 seconds. Deactivate it from the Saved Programs GUI.
+
+### On save
+
+A program with an event block is activated straight away, and any other program using the same event is deactivated. Editing out the event, or using the "Deactivate" button in the Saved Programs GUI also deactivates it.
+
+### Advanced Console
+
+Putting a program disk in and closing the Advanced Console re-activates an event program, or runs a program that has no event. Like other disks, it stays in the Advanced Console, so an immediate program runs again every time you close it.
+
+![Handles Program GUI](/images/docs/handles-saved-program.jpg)
+
+## Examples
+
+```
+TRAVEL X X + 1000
+```
+
+<HandlesIconRow
+  icons={[
+    'handles_travel',
+    'handles_x',
+    'handles_x',
+    'handles_plus',
+    'handles_1',
+    'handles_0',
+    'handles_0',
+    'handles_0'
+  ]}
+/>
+
+```
+IF POWER < 5 0 0 DO TRAVEL RECHARGER ELSE TRAVEL HOME END
+```
+
+<HandlesIconRow
+  icons={[
+    'handles_if',
+    'handles_power',
+    'handles_less_than',
+    'handles_5',
+    'handles_0',
+    'handles_0',
+    'handles_do',
+    'handles_travel',
+    'handles_recharger',
+    'handles_else',
+    'handles_travel',
+    'handles_home',
+    'handles_end'
+  ]}
+/>
+
+```
+ENTRY DO LIGHTS ON DOOR CLOSE
+```
+
+<HandlesIconRow
+  icons={[
+    'handles_entry',
+    'handles_do',
+    'handles_lights',
+    'handles_on',
+    'handles_door',
+    'handles_door_close'
+  ]}
+/>
+
+## Limits
+
+1000 steps and 20 actions per run, one TRAVEL per run.
+
+## Running a program
+
+You can run a program by:
+
+- Right-clicking on Handles with the Program Disk in your hand.
+- Placing the disk in the Advanced console.
+- Event programs run when the event is triggered on the server (one program per event).
+
+## Commands
+
+Disks can be renamed with a `/handles disk [name]` command.

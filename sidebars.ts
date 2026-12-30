@@ -263,6 +263,7 @@ const sidebars: SidebarsConfig = {
         'schematics',
         'archive',
         'handles',
+        'handles-programming',
         'voice'
       ],
     },
