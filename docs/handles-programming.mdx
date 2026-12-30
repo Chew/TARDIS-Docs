@@ -37,10 +37,10 @@ The Handles programming is block based &mdash; instructions are represented as b
 
 | Blocks                                                        | Meaning                                                 |
 |---------------------------------------------------------------|---------------------------------------------------------|
-| `DOOR` [=] `OPEN` / `CLOSE` / `LOCK` / `UNLOCK`                         | Door actions                                            |
+| `DOOR` [=] `OPEN` / `CLOSE` / `LOCK` / `UNLOCK`                         | Door actions; use `==` to check the state                                           |
 | `LIGHTS` / `SIEGE` [=] `ON` / `OFF`                                   |                                                         |
 | `POWER` [=] `ON` / `OFF` / `SHOW` / `REDSTONE`                          | `REDSTONE` pulses the Handles button for 1 second         |
-| `HIDE`, `REBUILD`, `SCAN`, `TAKE OFF`, `LAND`, `COME HERE `               | Commands                                                |
+| `HIDE`, `REBUILD`, `SCAN`, `TAKE OFF`, `LAND`, `COME HERE `, `SAY`               | Commands                                                |
 | `TRAVEL` `RANDOM` / `HOME` / `RECHARGER` / a storage disk             |                                                         |
 | `TRAVEL` [`X` value] [`Y` value] [`Z` value]                          | Missing axes stay as they are                           |
 | `VARIABLE` [`n`] = value                                          | `n` picks a variable; all start at 0 and last for one run |
