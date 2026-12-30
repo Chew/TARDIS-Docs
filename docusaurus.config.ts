@@ -140,10 +140,6 @@ const config: Config = {
                 href: "https://github.com/eccentricdevotion/TARDIS/releases",
               },
               {
-                label: "Spigot",
-                href: "https://www.spigotmc.org/resources/tardis.45729/",
-              },
-              {
                 label: "Modrinth",
                 href: "https://modrinth.com/plugin/tardis",
               },
