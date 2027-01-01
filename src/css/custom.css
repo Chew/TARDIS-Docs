@@ -38,6 +38,7 @@ code { color: #006ca6; }
 .indent1 { padding-left: 3em; }
 .indent2 { padding-left: 5em; }
 .indent3 { padding-left: 7em; }
+.indent4 { padding-left: 9em; }
 
 /*sidebar TARDIS*/
 #sidebar-tardis {

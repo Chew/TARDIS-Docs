@@ -1,0 +1,67 @@
+---
+layout: default
+title: Trenzalore Battles
+---
+
+import ConfigTable from "../src/components/ConfigTable";
+
+# Trenzalore Battles
+
+If the Trenzalore or Whoniverse dimensions, and the Weeping Angels module, are enabled on the server you can enable battles to fight against waves of aliens (Daleks, Cybermen, Weeping Angels, and Sontarans).
+
+- Only survival and adventure players in Trenzalore, or the Whoniverse region get attacked.
+- Players near each other share a battle.
+- Nothing spawns on peaceful difficulty.
+- If nobody is left within the radius for 15 seconds, including after dying, the battle ends and the cooldown starts.
+- The normal behaviour of Weeping Angels (teleporting players they touch) is disabled when they are in a battle.
+
+![Trenzalore battle](/images/docs/trenzalore_battle.jpg)
+
+## Battle configuration
+
+Server admins can change the battle options.
+
+```yaml title="/plugins/TARDIS/planets.yml"
+planets:
+  trenzalore:
+    ... other options
+    battles:
+      enabled: false
+      monsters: [DALEK, CYBERMAN, WEEPING_ANGEL, SONTARAN]
+      random_order: true
+      waves: 4
+      aliens_per_wave:
+        min: 10
+        max: 12
+      initial_delay: 30
+      delay_between_waves: 45
+      wave_timeout: 300
+      cooldown: 900
+      spawn_distance:
+        min: 16
+        max: 32
+      battle_radius: 64
+      boss_bar: true
+```
+
+<ConfigTable data={`
+planets:
+    trenzalore:
+        battles:
+            enabled: false # Sets whether battles are enabled on the server - also requires that \`planets.trenzalore.enabled\` is set to \`true\`
+            monsters: \[DALEK, CYBERMAN, WEEPING_ANGEL, SONTARAN\] # Set which monsters will spawn
+            random_order: true # Sets whether to shuffle the wave order for each battle
+            waves: 4 # Sets the number of waves per battle, the monster list repeats if there are more waves
+            aliens_per_wave:
+                min: 10 # Sets the minimum number if aliens that will spawn
+                max: 12 # Sets the maximum number if aliens that will spawn
+            initial_delay: 30 # Sets the number of seconds of warning before wave 1 starts
+            delay_between_waves: 45 # Sets the amount of seconds between waves
+            wave_timeout: 300 # Sets the amount of time before monster survivors are removed and the battle moves on
+            cooldown: 900 # Sets the cooldown period in seconds between battles - per player, after a battle ends
+            spawn_distance:
+                min: 16 # Sets the minimum distance a monster will spawn from the player
+                max: 32 # Sets the maximum distance a monster will spawn from the player
+            battle_radius: 64 # Sets the arena size of the battle - should be _at least_ \`spawn_distance.max + 16\`
+            boss_bar: true # Sets whether a boss bar displays during battles
+`} />

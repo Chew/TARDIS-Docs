@@ -264,7 +264,8 @@ const sidebars: SidebarsConfig = {
         'archive',
         'handles',
         'handles-programming',
-        'voice'
+        'voice',
+        'trenzalore-battles'
       ],
     },
     {
