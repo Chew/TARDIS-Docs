@@ -230,6 +230,7 @@ import TabItem from '@theme/TabItem';
 [Laundry room](/rooms/laundry "Laundry room")  
 [Lazarus Device](lazarus "Lazarus Device")  
 [Leaving the door open](enter-and-exit#leaving-the-door-open "Leaving the door open")  
+[Library (Planet)](planets#the-library "The Library")  
 [Localisation](localisation "Localisation")  
 
 </TabItem>
@@ -348,6 +349,7 @@ import TabItem from '@theme/TabItem';
 [Surgery](rooms/surgery "Surgery Room")  
 [Sutekh](modules/weeping-angels#sutekh "Sutekh")  
 [Sycorax](modules/weeping-angels#sycorax "Sycorax")  
+[Sycorax (Planet)](planets#planet-sycorax "Sycorax")  
 [System Upgrades](system-upgrades "System Upgrades")  
 
 </TabItem>
@@ -381,6 +383,7 @@ import TabItem from '@theme/TabItem';
 [Tetris](rooms/games#tetris "Tetris")  
 [Texture Commands](commands/texture "Texture Commands")  
 [The Beast](modules/weeping-angels#the-beast "The Beast")  
+[The Library](planets#the-library "The Library")  
 [The TARDIS door](enter-and-exit "The TARDIS door")  
 [Tic Tac Toe](rooms/games#tic-tac-toe "Tic Tac Toe")  
 [Time command](commands/misc#tardistime "Time command")  
@@ -395,6 +398,7 @@ import TabItem from '@theme/TabItem';
 [Travel Configuration](configuration/travel "Travel Configuration")  
 [Travelling time lord](travelling-time-lord "Travelling time lord")  
 [Tree command](commands/dev#tree "Tree commands")  
+[Trenzalore](planets#planet-trenzalore "Trenzalore")  
 
 </TabItem>
 <TabItem value="U" label="U">
